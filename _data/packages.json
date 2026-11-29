@@ -1,5 +1,28 @@
 [
  {
+  "name": "abs-client",
+  "title": "Audiobookshelf client",
+  "version": "0.5.0-1maemo1",
+  "section": "user/multimedia",
+  "short": "A client for an Audiobookshelf server (touch window and terminal): browse, listen, download, keep the position in sync",
+  "description": "Audiobooks (a touch window in the menu) and abs-cli (the terminal) log in to your Audiobookshelf server (the token is kept in ~/.config/abs-client/config.json with mode 600, the password is not),\nlists and searches the libraries, shows what you are listening to and plays a book with cmus: the files of the book are downloaded to the memory card\n(MyDocs/Audiobooks/author/title, with the cover, visible in the file manager; the next file is fetched while you listen) and abs-cli download keeps a whole\nbook for later without the network. The position is reported to the server every minute and when you stop, so you continue where you left off on any\ndevice. Books made of several files are one book with one position.\nStart with: abs-cli login http://server:13378/audiobookshelf USER. Python only, the standard library, no other dependencies. MIT.",
+  "depends": [
+   "python3.11",
+   "python3-hildonlite (>= 0.5.0)",
+   "cmus",
+   "screen"
+  ],
+  "installed_kb": 184,
+  "size": 47352,
+  "maintainer": "elPytel",
+  "upstream": "",
+  "file": "abs-client_0.5.0-1maemo1_armel.deb",
+  "url": "https://n900-resurrection.github.io/n900-repository/pool/main/abs-client/abs-client_0.5.0-1maemo1_armel.deb",
+  "other_versions": [],
+  "icon": "/assets/packages/icons/abs-client.png",
+  "install": true
+ },
+ {
   "name": "abuse",
   "title": "Abuse",
   "version": "0.9.1-1maemo2",
@@ -11,7 +34,7 @@
    "libsdl2 (>= 2.30)",
    "libsdl2-mixer (>= 2.8)"
   ],
-  "installed_kb": 17288,
+  "installed_kb": 17132,
   "size": 3925674,
   "maintainer": "elPytel (build of upstream Abuse)",
   "upstream": "https://github.com/Xenoveritas/abuse",
@@ -31,7 +54,7 @@
   "depends": [
    "libc6"
   ],
-  "installed_kb": 6280,
+  "installed_kb": 6232,
   "size": 2672380,
   "maintainer": "elPytel (build of upstream age by Filippo Valsorda and contributors)",
   "upstream": "https://age-encryption.org",
@@ -53,7 +76,7 @@
   "depends": [
    "libc6"
   ],
-  "installed_kb": 16212,
+  "installed_kb": 16128,
   "size": 5759200,
   "maintainer": "elPytel (build of upstream amfora by makeworld and contributors)",
   "upstream": "https://github.com/makew0rld/amfora",
@@ -76,7 +99,7 @@
    "libc6 (>= 2.5)",
    "libncurses5"
   ],
-  "installed_kb": 26688,
+  "installed_kb": 26540,
   "size": 23763874,
   "maintainer": "elPytel (build of upstream Angband)",
   "upstream": "https://rephial.org/",
@@ -99,7 +122,7 @@
    "sudo",
    "dialog"
   ],
-  "installed_kb": 60,
+  "installed_kb": 24,
   "size": 10192,
   "maintainer": "elPytel",
   "upstream": "",
@@ -117,23 +140,24 @@
  {
   "name": "apt-transport-curl",
   "title": "apt-transport-curl",
-  "version": "0.1-1maemo5",
+  "version": "0.1-1maemo6",
   "section": "user/system",
   "short": "apt over HTTPS with TLS 1.2/1.3 (through curl 8)",
   "description": "Replaces the apt method /usr/lib/apt/methods/https (old libcurl with OpenSSL 0.9.8, TLS 1.0 only) by a script that runs /usr/bin/curl. Repositories on GitHub Pages and other modern HTTPS servers then work with apt and the Application Manager.\nThe original method is kept as https.distrib and restored when the package is removed. Certificates are always verified (CA bundle of the curl package); Acquire::https::Curl-Insecure \"true\" turns it off, Acquire::https::CaInfo selects another bundle.",
   "depends": [
    "curl",
    "apt-transport-https",
-   "bash3",
+   "bash3 | bash4-opt | bash4",
    "coreutils-gnu"
   ],
-  "installed_kb": 88,
-  "size": 10614,
+  "installed_kb": 20,
+  "size": 10624,
   "maintainer": "elPytel",
   "upstream": "",
-  "file": "apt-transport-curl_0.1-1maemo5_armel.deb",
-  "url": "https://n900-resurrection.github.io/n900-repository/pool/main/apt-transport-curl/apt-transport-curl_0.1-1maemo5_armel.deb",
+  "file": "apt-transport-curl_0.1-1maemo6_armel.deb",
+  "url": "https://n900-resurrection.github.io/n900-repository/pool/main/apt-transport-curl/apt-transport-curl_0.1-1maemo6_armel.deb",
   "other_versions": [
+   "0.1-1maemo5",
    "0.1-1maemo4",
    "0.1-1maemo3",
    "0.1-1maemo2",
@@ -153,7 +177,7 @@
    "libc6 (>= 2.5)",
    "libncurses5 (>= 5.7)"
   ],
-  "installed_kb": 1112,
+  "installed_kb": 1064,
   "size": 582418,
   "maintainer": "elPytel",
   "upstream": "",
@@ -173,7 +197,7 @@
   "depends": [
    "libc6"
   ],
-  "installed_kb": 5284,
+  "installed_kb": 5236,
   "size": 3014240,
   "maintainer": "elPytel (build of upstream bat by David Peter and contributors)",
   "upstream": "https://github.com/sharkdp/bat",
@@ -196,7 +220,7 @@
   "depends": [
    "libc6 (>= 2.5)"
   ],
-  "installed_kb": 76,
+  "installed_kb": 24,
   "size": 8172,
   "maintainer": "elPytel",
   "upstream": "",
@@ -219,7 +243,7 @@
    "libsdl2 (>= 2.30)",
    "libsdl2-image (>= 2.8)"
   ],
-  "installed_kb": 1940,
+  "installed_kb": 1860,
   "size": 888938,
   "maintainer": "elPytel (build of upstream Brogue CE)",
   "upstream": "https://github.com/tmewett/BrogueCE",
@@ -241,8 +265,8 @@
    "python3-hildonlite (>= 0.4.0)",
    "xserver-xorg-input-evdev-mouse"
   ],
-  "installed_kb": 164,
-  "size": 34528,
+  "installed_kb": 88,
+  "size": 34526,
   "maintainer": "elPytel",
   "upstream": "",
   "file": "bt-kbmouse_0.1-1maemo1_armel.deb",
@@ -261,7 +285,7 @@
   "depends": [
    "libc6 (>= 2.5)"
   ],
-  "installed_kb": 1080,
+  "installed_kb": 1032,
   "size": 605014,
   "maintainer": "elPytel",
   "upstream": "",
@@ -281,7 +305,7 @@
   "depends": [
    "maemosec-certman-tools"
   ],
-  "installed_kb": 532,
+  "installed_kb": 484,
   "size": 121004,
   "maintainer": "elPytel",
   "upstream": "",
@@ -304,7 +328,7 @@
    "zlib1g",
    "libtinymail-camel-1.0-0"
   ],
-  "installed_kb": 4608,
+  "installed_kb": 4560,
   "size": 2141474,
   "maintainer": "elPytel",
   "upstream": "",
@@ -324,7 +348,7 @@
   "depends": [
    "libc6 (>= 2.5)"
   ],
-  "installed_kb": 300,
+  "installed_kb": 224,
   "size": 110366,
   "maintainer": "elPytel",
   "upstream": "https://gitlab.com/jallbrit/cbonsai",
@@ -346,7 +370,7 @@
   "depends": [
    "libc6"
   ],
-  "installed_kb": 5140,
+  "installed_kb": 5064,
   "size": 2419204,
   "maintainer": "elPytel (build of upstream chess-tui by Thomas Mauran and contributors)",
   "upstream": "https://github.com/thomas-mauran/chess-tui",
@@ -368,7 +392,7 @@
    "libsdl2 (>= 2.30)",
    "libsdl2-mixer (>= 2.8)"
   ],
-  "installed_kb": 3572,
+  "installed_kb": 3496,
   "size": 1506440,
   "maintainer": "elPytel (build of upstream Chocolate Doom)",
   "upstream": "https://www.chocolate-doom.org/",
@@ -391,8 +415,8 @@
    "libc6 (>= 2.5)",
    "libncurses5 (>= 5.7)"
   ],
-  "installed_kb": 164,
-  "size": 38340,
+  "installed_kb": 80,
+  "size": 38338,
   "maintainer": "elPytel",
   "upstream": "https://github.com/abishekvashok/cmatrix",
   "file": "cmatrix_2.0-1maemo2_armel.deb",
@@ -414,7 +438,7 @@
    "libc6",
    "libpulse0"
   ],
-  "installed_kb": 5376,
+  "installed_kb": 5264,
   "size": 2489006,
   "maintainer": "elPytel (build of upstream cmus by Timo Hirvonen, Kevin Ko and contributors)",
   "upstream": "https://cmus.github.io",
@@ -435,7 +459,7 @@
    "libc6",
    "curl"
   ],
-  "installed_kb": 11388,
+  "installed_kb": 11312,
   "size": 4444060,
   "maintainer": "elPytel (build of upstream cointop by Miguel Mota and contributors)",
   "upstream": "https://github.com/cointop-sh/cointop",
@@ -455,7 +479,7 @@
   "depends": [
    "python3.11"
   ],
-  "installed_kb": 3004,
+  "installed_kb": 2856,
   "size": 881850,
   "maintainer": "elPytel",
   "upstream": "github.com/9001/copyparty",
@@ -477,8 +501,8 @@
    "python3-hildonlite (>= 0.5.0)",
    "copyparty (>= 1.20.26-1maemo2)"
   ],
-  "installed_kb": 108,
-  "size": 20024,
+  "installed_kb": 48,
+  "size": 20022,
   "maintainer": "elPytel",
   "upstream": "this",
   "file": "copyparty-hildon_0.1-1maemo1_armel.deb",
@@ -497,7 +521,7 @@
   "depends": [
    "libc6 (>= 2.5.1-1eglibc27)"
   ],
-  "installed_kb": 1592,
+  "installed_kb": 1536,
   "size": 852190,
   "maintainer": "elPytel",
   "upstream": "https://curl.se/",
@@ -521,7 +545,7 @@
    "libsdl2 (>= 2.30)",
    "libsdl2-image (>= 2.8)"
   ],
-  "installed_kb": 8700,
+  "installed_kb": 8592,
   "size": 7074436,
   "maintainer": "elPytel (build of upstream DevilutionX)",
   "upstream": "https://github.com/diasurgical/devilutionX",
@@ -544,7 +568,7 @@
   "depends": [
    "libc6 (>= 2.5)"
   ],
-  "installed_kb": 396,
+  "installed_kb": 348,
   "size": 189752,
   "maintainer": "elPytel (build of upstream dialog by Thomas E. Dickey)",
   "upstream": "https://invisible-island.net/dialog/",
@@ -564,7 +588,7 @@
   "depends": [
    "libc6"
   ],
-  "installed_kb": 3028,
+  "installed_kb": 2980,
   "size": 1408644,
   "maintainer": "elPytel (build of upstream fd by David Peter and contributors)",
   "upstream": "https://github.com/sharkdp/fd",
@@ -586,7 +610,7 @@
   "depends": [
    "libc6 (>= 2.5)"
   ],
-  "installed_kb": 5896,
+  "installed_kb": 5856,
   "size": 2807046,
   "maintainer": "elPytel",
   "upstream": "https://ffmpeg.org/",
@@ -608,7 +632,7 @@
   "depends": [
    "libc6 (>= 2.5)"
   ],
-  "installed_kb": 10800,
+  "installed_kb": 10740,
   "size": 553616,
   "maintainer": "elPytel (build of upstream file by Christos Zoulas and contributors)",
   "upstream": "https://www.darwinsys.com/file/",
@@ -628,7 +652,7 @@
   "depends": [
    "libc6"
   ],
-  "installed_kb": 4500,
+  "installed_kb": 4452,
   "size": 1813842,
   "maintainer": "elPytel (build of upstream fzf by Junegunn Choi and contributors)",
   "upstream": "https://github.com/junegunn/fzf",
@@ -651,7 +675,7 @@
    "libc6 (>= 2.5.1-1eglibc27)",
    "curl (>= 8.23.0)"
   ],
-  "installed_kb": 21424,
+  "installed_kb": 21324,
   "size": 11476394,
   "maintainer": "elPytel",
   "upstream": "https://git-scm.com/",
@@ -667,7 +691,7 @@
  {
   "name": "gothi",
   "title": "gothi",
-  "version": "0.8.1-1maemo1",
+  "version": "0.15.0-1maemo1",
   "section": "user/utilities",
   "short": "A Flipper Zero style interface: menu, clock, battery, animations (keyboard and touch)",
   "description": "gothi shows the 128x64 one-bit screen of the Flipper Zero with its original graphics and six keys: with the keyboard slid out the screen fills the display and the arrows, Enter and Backspace control it, with the keyboard closed there is a cross and a Back button for the touch screen. Applications: clock, battery, key test, a player of the firmware animations. Colour and screen size are set in Settings.\nWritten in Python 3 (SDL 2 through PySDL2). The graphics of the Flipper Zero firmware (GPL-3.0, Flipper Devices Inc.) are included; this package is not affiliated with Flipper Devices.\nUpstream: https://github.com/n900-resurrection/n900-gothi",
@@ -676,13 +700,16 @@
    "python3-pysdl2 (>= 0.9.17)",
    "libsdl2 (>= 2.30)"
   ],
-  "installed_kb": 4836,
-  "size": 671808,
+  "installed_kb": 4620,
+  "size": 695930,
   "maintainer": "elPytel",
   "upstream": "https://github.com/n900-resurrection/n900-gothi",
-  "file": "gothi_0.8.1-1maemo1_armel.deb",
-  "url": "https://n900-resurrection.github.io/n900-repository/pool/main/gothi/gothi_0.8.1-1maemo1_armel.deb",
-  "other_versions": [],
+  "file": "gothi_0.15.0-1maemo1_armel.deb",
+  "url": "https://n900-resurrection.github.io/n900-repository/pool/main/gothi/gothi_0.15.0-1maemo1_armel.deb",
+  "other_versions": [
+   "0.8.1-1maemo1",
+   "0.12.0-1maemo1"
+  ],
   "icon": "/assets/packages/icons/gothi.png",
   "install": true
  },
@@ -698,8 +725,8 @@
    "copyparty",
    "curl"
   ],
-  "installed_kb": 28,
-  "size": 3706,
+  "installed_kb": 4,
+  "size": 3704,
   "maintainer": "elPytel",
   "upstream": "https://github.com/n900-resurrection/nokia-n900-apps",
   "file": "gothi-copyparty_0.2.0-1maemo1_armel.deb",
@@ -709,24 +736,71 @@
   "install": true
  },
  {
-  "name": "gothi-gps",
-  "title": "gothi: GPS",
-  "version": "0.1.0-1maemo1",
+  "name": "gothi-fmtx",
+  "title": "gothi: FM transmitter",
+  "version": "0.2.0-1maemo1",
   "section": "user/utilities",
-  "short": "Module for gothi: data of the GPS (fix, satellites, position, speed)",
-  "description": "Adds the entry GPS to the menu Modules of gothi (restart gothi after the installation): the screen shows whether the GPS has a fix, the satellites in view and in use and, with a fix, the position, altitude, speed and track. The GPS is switched on while the page is open and off when you leave it.\nIt needs a view of the sky (it does not work in a flat). The GPS is started with the satellite method only, nothing is sent to a server. The system switch of the GPS (Settings, Location) is turned on for the time of the run and put back afterwards.\nUpstream: https://github.com/n900-resurrection/nokia-n900-apps",
+  "short": "Module for gothi: control the FM transmitter",
+  "description": "Adds three entries to gothi (restart gothi after the installation): FM transmitter (one screen: on/off with ON AIR, the frequency with Left and Right in 100 kHz steps, the station name), FM station name and FM radio text (RDS, typed on the keyboard).\nSafeguards: every start asks for a confirmation, and an automatic switch-off (30 minutes, changeable) runs even when gothi is closed. It uses fmtx_client of the package fmtx-middleware and does not increase the transmitter power.\nTransmit only where it is allowed: the frequency range that the phone reports is a limit of the hardware, not a permission.\nUpstream: https://github.com/n900-resurrection/nokia-n900-apps",
   "depends": [
-   "gothi (>= 0.7.0)",
-   "python-location"
+   "gothi (>= 0.9.0)",
+   "fmtx-middleware"
   ],
-  "installed_kb": 32,
-  "size": 2618,
+  "installed_kb": 12,
+  "size": 1778,
   "maintainer": "elPytel",
   "upstream": "https://github.com/n900-resurrection/nokia-n900-apps",
-  "file": "gothi-gps_0.1.0-1maemo1_armel.deb",
-  "url": "https://n900-resurrection.github.io/n900-repository/pool/main/gothi-gps/gothi-gps_0.1.0-1maemo1_armel.deb",
+  "file": "gothi-fmtx_0.2.0-1maemo1_armel.deb",
+  "url": "https://n900-resurrection.github.io/n900-repository/pool/main/gothi-fmtx/gothi-fmtx_0.2.0-1maemo1_armel.deb",
   "other_versions": [],
+  "icon": "/assets/packages/icons/gothi-fmtx.png",
+  "install": true
+ },
+ {
+  "name": "gothi-gps",
+  "title": "gothi: GPS",
+  "version": "0.3.0-1maemo1",
+  "section": "user/utilities",
+  "short": "Modules for gothi: GPS data, A-GPS and a track recorder with GPX export",
+  "description": "Adds the entry GPS to the menu Modules of gothi (restart gothi after the installation): the screen shows whether the GPS has a fix, the satellites in view and in use and, with a fix, the position, altitude, speed and track. The GPS is switched on while the page is open and off when you leave it.\nThe entry GPS track records where you went (in the background, also when gothi is closed or the screen is off) into ~/MyDocs/gothi/tracks and exports the track as a GPX file; it lists the tracks with statistics.\nIt needs a view of the sky (it does not work in a flat). The GPS is started with the satellite method only, nothing is sent to a server. The system switch of the GPS (Settings, Location) is turned on for the time of the run and put back afterwards.\nUpstream: https://github.com/n900-resurrection/nokia-n900-apps",
+  "depends": [
+   "gothi (>= 0.11.0)",
+   "python-location",
+   "python3.11"
+  ],
+  "installed_kb": 52,
+  "size": 12430,
+  "maintainer": "elPytel",
+  "upstream": "https://github.com/n900-resurrection/nokia-n900-apps",
+  "file": "gothi-gps_0.3.0-1maemo1_armel.deb",
+  "url": "https://n900-resurrection.github.io/n900-repository/pool/main/gothi-gps/gothi-gps_0.3.0-1maemo1_armel.deb",
+  "other_versions": [
+   "0.1.0-1maemo1"
+  ],
   "icon": "/assets/packages/icons/gothi-gps.png",
+  "install": true
+ },
+ {
+  "name": "gothi-ir",
+  "title": "gothi: infrared",
+  "version": "0.2.0-1maemo1",
+  "section": "user/utilities",
+  "short": "Module for gothi: infrared remotes (Flipper .ir files)",
+  "description": "Adds the entry Infrared to the menu Modules of gothi (restart gothi after the installation): a list of remotes, a list of their buttons, OK sends the button with the IR transmitter of the N900.\nThe remotes are Flipper .ir files. Put them in MyDocs/gothi/ir (copy from a computer over USB, or upload with the file server module) or in ~/.config/gothi/ir; they are found every time the module is opened. A sample remote (a Samsung TV) is installed in /opt/gothi/ir.\nProtocols: NEC (also ext, 42, 42ext), Samsung32, SIRC (12, 15, 20 bits), RC5 and raw signals. The N900 can only send, it cannot learn a remote. The IR driver is loaded through pierogi and unloaded again when you leave the module.\nUpstream: https://github.com/n900-resurrection/nokia-n900-apps",
+  "depends": [
+   "gothi (>= 0.13.0)",
+   "python3.11"
+  ],
+  "installed_kb": 72,
+  "size": 20472,
+  "maintainer": "elPytel",
+  "upstream": "https://github.com/n900-resurrection/nokia-n900-apps",
+  "file": "gothi-ir_0.2.0-1maemo1_armel.deb",
+  "url": "https://n900-resurrection.github.io/n900-repository/pool/main/gothi-ir/gothi-ir_0.2.0-1maemo1_armel.deb",
+  "other_versions": [
+   "0.1.2-1maemo1"
+  ],
+  "icon": "/assets/packages/icons/gothi-ir.png",
   "install": true
  },
  {
@@ -740,8 +814,8 @@
    "gothi (>= 0.5.1)",
    "openssh-server"
   ],
-  "installed_kb": 28,
-  "size": 3862,
+  "installed_kb": 4,
+  "size": 3860,
   "maintainer": "elPytel",
   "upstream": "https://github.com/n900-resurrection/nokia-n900-apps",
   "file": "gothi-ssh_0.1.0-1maemo1_armel.deb",
@@ -761,7 +835,7 @@
    "gothi (>= 0.5.0)",
    "ntp-sync"
   ],
-  "installed_kb": 28,
+  "installed_kb": 4,
   "size": 3806,
   "maintainer": "elPytel",
   "upstream": "https://github.com/n900-resurrection/nokia-n900-apps",
@@ -782,7 +856,7 @@
    "gothi (>= 0.8.0)",
    "tiny"
   ],
-  "installed_kb": 32,
+  "installed_kb": 8,
   "size": 4402,
   "maintainer": "elPytel",
   "upstream": "https://github.com/n900-resurrection/nokia-n900-apps",
@@ -813,7 +887,7 @@
    "curl",
    "quickjs"
   ],
-  "installed_kb": 2760,
+  "installed_kb": 2416,
   "size": 632614,
   "maintainer": "elPytel (build of upstream gPodder by Thomas Perl)",
   "upstream": "http://gpodder.org/",
@@ -836,7 +910,7 @@
   "depends": [
    "libc6"
   ],
-  "installed_kb": 22776,
+  "installed_kb": 22700,
   "size": 9751738,
   "maintainer": "elPytel (build of upstream gurk-rs by boxdot and contributors)",
   "upstream": "https://github.com/boxdot/gurk-rs",
@@ -856,7 +930,7 @@
   "depends": [
    "libc6 (>= 2.5)"
   ],
-  "installed_kb": 528,
+  "installed_kb": 444,
   "size": 224282,
   "maintainer": "elPytel",
   "upstream": "https://github.com/htop-dev/htop",
@@ -881,7 +955,7 @@
    "calendar-backend",
    "curl"
   ],
-  "installed_kb": 152,
+  "installed_kb": 68,
   "size": 33474,
   "maintainer": "elPytel",
   "upstream": "this",
@@ -904,7 +978,7 @@
    "libc6 (>= 2.5)",
    "curl"
   ],
-  "installed_kb": 6432,
+  "installed_kb": 6364,
   "size": 2731142,
   "maintainer": "elPytel (build of upstream irssi by the Irssi project)",
   "upstream": "https://irssi.org",
@@ -924,7 +998,7 @@
   "depends": [
    "libc6 (>= 2.5)"
   ],
-  "installed_kb": 852,
+  "installed_kb": 804,
   "size": 345500,
   "maintainer": "elPytel",
   "upstream": "https://jqlang.org/",
@@ -946,7 +1020,7 @@
   "depends": [
    "libc6 (>= 2.4)"
   ],
-  "installed_kb": 584,
+  "installed_kb": 536,
   "size": 227784,
   "maintainer": "elPytel (build of upstream less by Mark Nudelman)",
   "upstream": "https://www.greenwoodsoftware.com/less/",
@@ -966,8 +1040,8 @@
   "depends": [
    "libc6"
   ],
-  "installed_kb": 5736,
-  "size": 2246558,
+  "installed_kb": 5652,
+  "size": 2246560,
   "maintainer": "elPytel (build of upstream lf by Gokcehan Kara and contributors)",
   "upstream": "https://github.com/gokcehan/lf",
   "file": "lf_41-1maemo1_armel.deb",
@@ -987,8 +1061,8 @@
    "libc6 (>= 2.5)",
    "libx11-6"
   ],
-  "installed_kb": 1288,
-  "size": 508200,
+  "installed_kb": 1244,
+  "size": 508198,
   "maintainer": "elPytel (build of upstream SDL by Sam Lantinga and contributors)",
   "upstream": "https://libsdl.org/",
   "file": "libsdl2_2.30.11-1maemo4_armel.deb",
@@ -1010,7 +1084,7 @@
    "libc6 (>= 2.5)",
    "libsdl2 (>= 2.30)"
   ],
-  "installed_kb": 128,
+  "installed_kb": 96,
   "size": 54474,
   "maintainer": "elPytel (build of upstream SDL_image by Sam Lantinga and contributors)",
   "upstream": "https://github.com/libsdl-org/SDL_image",
@@ -1031,7 +1105,7 @@
    "libc6 (>= 2.5)",
    "libsdl2 (>= 2.30)"
   ],
-  "installed_kb": 280,
+  "installed_kb": 248,
   "size": 131692,
   "maintainer": "elPytel (build of upstream SDL_mixer by Sam Lantinga and contributors)",
   "upstream": "https://github.com/libsdl-org/SDL_mixer",
@@ -1052,7 +1126,7 @@
    "libc6 (>= 2.5)",
    "libsdl2 (>= 2.30)"
   ],
-  "installed_kb": 668,
+  "installed_kb": 636,
   "size": 355622,
   "maintainer": "elPytel (build of upstream SDL_ttf by Sam Lantinga and contributors)",
   "upstream": "https://github.com/libsdl-org/SDL_ttf",
@@ -1075,8 +1149,8 @@
    "telepathy-haze",
    "signal-bridge"
   ],
-  "installed_kb": 128,
-  "size": 21026,
+  "installed_kb": 52,
+  "size": 21024,
   "maintainer": "elPytel",
   "upstream": "",
   "file": "libsignal-purple_0.1-1maemo1_armel.deb",
@@ -1096,7 +1170,7 @@
    "libc6 (>= 2.5)",
    "zlib1g"
   ],
-  "installed_kb": 4800,
+  "installed_kb": 4712,
   "size": 2351604,
   "maintainer": "elPytel (build of upstream Links by Mikulas Patocka and contributors)",
   "upstream": "http://links.twibright.com",
@@ -1111,7 +1185,7 @@
  {
   "name": "llama-chat",
   "title": "Story teller (chat window)",
-  "version": "0.1-1maemo2",
+  "version": "0.1-1maemo3",
   "section": "user/games",
   "short": "A chat window for tiny story-telling language models (llama2.c)",
   "description": "A touch application on top of llama2c. You write the first words or a turn of a story, the model continues it token by token (about three tokens\nper second on the N900, roughly the speed of reading). The menu of the title bar opens the settings: the model, the temperature, the length of a turn, top-p\nand how much of the story the model remembers. The list of models shows the ones that can be downloaded (stories15M, 61 MB; TinyStories 25M, 98 MB,\nwhich is converted on the phone from the Hugging Face checkpoint); the downloads are checked by SHA-256, and your own models can be added in\n~/.llama-chat/models.json. Only models that fit in the RAM of the phone are offered. Upstream: this project (MIT); the engine is llama2.c by Andrej Karpathy (MIT).",
@@ -1121,20 +1195,22 @@
    "llama2c (>= 0.0.20240529-1maemo2)",
    "curl"
   ],
-  "installed_kb": 116,
-  "size": 22264,
+  "installed_kb": 64,
+  "size": 23402,
   "maintainer": "elPytel",
   "upstream": "this",
-  "file": "llama-chat_0.1-1maemo2_armel.deb",
-  "url": "https://n900-resurrection.github.io/n900-repository/pool/main/llama-chat/llama-chat_0.1-1maemo2_armel.deb",
-  "other_versions": [],
+  "file": "llama-chat_0.1-1maemo3_armel.deb",
+  "url": "https://n900-resurrection.github.io/n900-repository/pool/main/llama-chat/llama-chat_0.1-1maemo3_armel.deb",
+  "other_versions": [
+   "0.1-1maemo2"
+  ],
   "icon": "/assets/packages/icons/llama-chat.png",
   "install": true
  },
  {
   "name": "llama2c",
   "title": "Story teller (llama2.c)",
-  "version": "0.0.20240529-1maemo2",
+  "version": "0.0.20240529-1maemo3",
   "section": "user/games",
   "short": "A tiny language model that tells stories (llama2.c)",
   "description": "llama2.c is Karpathy's inference engine for the Llama 2 architecture, one C file without dependencies. With the small TinyStories models it continues a few first words into a children's story: stories15M (15 million weights) runs at about 3 tokens per second on the N900.\nllama-story asks for the first words of the story. The model of 61 MB is downloaded once to ~/llama2c on request; the tiny stories260K (1 MB) is in the package. llama2c is the engine itself (llama2c model.bin -i \"Once upon a time\"), llama2c-q8 reads int8 quantized models.\nA model has to fit in RAM: bigger ones (stories42M, 167 MB) read the flash for every token and take half a minute per token.\nUpstream: https://github.com/karpathy/llama2.c",
@@ -1142,13 +1218,15 @@
    "libc6 (>= 2.5)",
    "curl"
   ],
-  "installed_kb": 1688,
-  "size": 1254690,
+  "installed_kb": 1600,
+  "size": 1255016,
   "maintainer": "elPytel",
   "upstream": "https://github.com/karpathy/llama2.c",
-  "file": "llama2c_0.0.20240529-1maemo2_armel.deb",
-  "url": "https://n900-resurrection.github.io/n900-repository/pool/main/llama2c/llama2c_0.0.20240529-1maemo2_armel.deb",
-  "other_versions": [],
+  "file": "llama2c_0.0.20240529-1maemo3_armel.deb",
+  "url": "https://n900-resurrection.github.io/n900-repository/pool/main/llama2c/llama2c_0.0.20240529-1maemo3_armel.deb",
+  "other_versions": [
+   "0.0.20240529-1maemo2"
+  ],
   "icon": "/assets/packages/icons/llama2c.png",
   "install": true
  },
@@ -1189,7 +1267,7 @@
   "depends": [
    "libc6 (>= 2.5)"
   ],
-  "installed_kb": 1636,
+  "installed_kb": 1560,
   "size": 652448,
   "maintainer": "elPytel",
   "upstream": "https://mandoc.bsd.lv/",
@@ -1209,7 +1287,7 @@
   "depends": [
    "libc6 (>= 2.5)"
   ],
-  "installed_kb": 4060,
+  "installed_kb": 3956,
   "size": 1145758,
   "maintainer": "elPytel (build of upstream mc by the Midnight Commander team)",
   "upstream": "https://midnight-commander.org",
@@ -1231,7 +1309,7 @@
   "depends": [
    "libc6"
   ],
-  "installed_kb": 20324,
+  "installed_kb": 20284,
   "size": 10116426,
   "maintainer": "elPytel (build of upstream mdcat by Sebastian Wiesner and contributors)",
   "upstream": "https://github.com/swsnr/mdcat",
@@ -1251,8 +1329,8 @@
   "depends": [
    "libc6"
   ],
-  "installed_kb": 12532,
-  "size": 4946938,
+  "installed_kb": 12448,
+  "size": 4946940,
   "maintainer": "elPytel (build of upstream micro by Zachary Yedidia and contributors)",
   "upstream": "https://micro-editor.github.io",
   "file": "micro_2.0.15-1maemo2_armel.deb",
@@ -1274,7 +1352,7 @@
    "libnss3",
    "libnspr4"
   ],
-  "installed_kb": 2800,
+  "installed_kb": 2760,
   "size": 1346226,
   "maintainer": "elPytel",
   "upstream": "",
@@ -1295,7 +1373,7 @@
    "libc6 (>= 2.5)",
    "curl"
   ],
-  "installed_kb": 3484,
+  "installed_kb": 3436,
   "size": 1714710,
   "maintainer": "elPytel",
   "upstream": "",
@@ -1319,7 +1397,7 @@
    "curl",
    "msmtp"
   ],
-  "installed_kb": 4244,
+  "installed_kb": 4144,
   "size": 2088074,
   "maintainer": "elPytel",
   "upstream": "",
@@ -1348,7 +1426,7 @@
    "msmtp",
    "mutt"
   ],
-  "installed_kb": 132,
+  "installed_kb": 72,
   "size": 29406,
   "maintainer": "elPytel",
   "upstream": "",
@@ -1372,7 +1450,7 @@
   "depends": [
    "libc6 (>= 2.5)"
   ],
-  "installed_kb": 1024,
+  "installed_kb": 920,
   "size": 332288,
   "maintainer": "elPytel",
   "upstream": "https://www.nano-editor.org",
@@ -1393,7 +1471,7 @@
    "libc6 (>= 2.5)",
    "libncurses5 (>= 5.7)"
   ],
-  "installed_kb": 192,
+  "installed_kb": 108,
   "size": 49718,
   "maintainer": "elPytel (build of upstream ncdu by Yoran Heling)",
   "upstream": "https://dev.yorhel.nl/ncdu",
@@ -1417,7 +1495,7 @@
    "nplay",
    "ffmpeg"
   ],
-  "installed_kb": 140,
+  "installed_kb": 80,
   "size": 25962,
   "maintainer": "elPytel",
   "upstream": "this",
@@ -1438,8 +1516,8 @@
    "libc6 (>= 2.5)",
    "libsdl1.2"
   ],
-  "installed_kb": 5376,
-  "size": 2527944,
+  "installed_kb": 5336,
+  "size": 2527940,
   "maintainer": "elPytel",
   "upstream": "",
   "file": "nplay_0.1-1maemo3_armel.deb",
@@ -1461,7 +1539,7 @@
   "depends": [
    "busybox"
   ],
-  "installed_kb": 60,
+  "installed_kb": 16,
   "size": 6126,
   "maintainer": "elPytel",
   "upstream": "",
@@ -1486,7 +1564,7 @@
    "libsdl2-image (>= 2.8)",
    "libsdl2-mixer (>= 2.8)"
   ],
-  "installed_kb": 7916,
+  "installed_kb": 7824,
   "size": 1622564,
   "maintainer": "elPytel (build of upstream NXEngine-evo)",
   "upstream": "https://github.com/nxengine/nxengine-evo",
@@ -1509,7 +1587,7 @@
    "file",
    "less"
   ],
-  "installed_kb": 8704,
+  "installed_kb": 8296,
   "size": 2810226,
   "maintainer": "elPytel (packaging of upstream offpunk by Ploum and contributors)",
   "upstream": "https://offpunk.net",
@@ -1522,20 +1600,22 @@
  {
   "name": "openssh",
   "title": "OpenSSH 10.6p2",
-  "version": "1:10.6p2-1maemo2",
+  "version": "1:10.6p2-1maemo7",
   "section": "user/network",
-  "short": "OpenSSH 10.6p2 client and server (modern ciphers, OpenSSL 3), alongside the system one",
-  "description": "OpenSSH 10.6p2 portable for Maemo 5 with a private static OpenSSL 3 and zlib, installed in /opt/openssh. The system OpenSSH 5.1 stays as it is.\nClient: ssh-modern, scp-modern, sftp-modern, ssh-keygen-modern (ed25519 keys, modern key exchange, works with current servers).\nServer: /opt/openssh/sbin/sshd on port 2222, keys only, no root login (see /opt/openssh/etc/sshd_config). It is not started by the package.\nNot tested on a real N900 when it was packaged: the sandbox of sshd is the rlimit one (the 2.6.28 kernel has no seccomp filter).",
+  "short": "OpenSSH 10.6p2 client and server (modern ciphers, OpenSSL 3), replaces the system OpenSSH 5.1",
+  "description": "OpenSSH 10.6p2 portable for Maemo 5 with a private static OpenSSL 3 and zlib, installed in /opt/openssh. It REPLACES the system OpenSSH 5.1 (openssh-client, openssh-server, openssh-common are removed when it is installed).\nInstall it only after the server was tried with openssh-switch (trial, then confirm): it needs your public key in /home/user/.ssh/authorized_keys or /root/.ssh/authorized_keys, because passwords are refused.\nClient: ssh, scp, sftp, ssh-keygen, ssh-add, ssh-agent (ed25519 keys, modern key exchange, works with current servers). Server: the upstart job sshd on port 22, keys only, root only with a key (see /opt/openssh/etc/sshd_config).\nThe sandbox of sshd is the rlimit one (the 2.6.28 kernel has no seccomp filter); not included: ssh-keyscan, ssh-copy-id.",
   "depends": [
    "libc6 (>= 2.5)"
   ],
-  "installed_kb": 25100,
-  "size": 11575878,
+  "installed_kb": 25044,
+  "size": 11584156,
   "maintainer": "elPytel (build of upstream OpenSSH by the OpenBSD project)",
   "upstream": "",
-  "file": "openssh_10.6p2-1maemo2_armel.deb",
-  "url": "https://n900-resurrection.github.io/n900-repository/pool/main/openssh/openssh_10.6p2-1maemo2_armel.deb",
+  "file": "openssh_10.6p2-1maemo7_armel.deb",
+  "url": "https://n900-resurrection.github.io/n900-repository/pool/main/openssh/openssh_10.6p2-1maemo7_armel.deb",
   "other_versions": [
+   "1:10.6p2-1maemo5",
+   "1:10.6p2-1maemo2",
    "10.6p2-1maemo1"
   ],
   "icon": "/assets/packages/icons/openssh.png",
@@ -1554,7 +1634,7 @@
    "libsdl-mixer1.2",
    "libsdl-image1.2"
   ],
-  "installed_kb": 5452,
+  "installed_kb": 5324,
   "size": 1993322,
   "maintainer": "elPytel",
   "upstream": "https://openxcom.org",
@@ -1575,7 +1655,7 @@
    "libc6 (>= 2.5)",
    "curl"
   ],
-  "installed_kb": 10532,
+  "installed_kb": 10472,
   "size": 4660620,
   "maintainer": "elPytel (build of upstream Profanity by James Booth and contributors)",
   "upstream": "https://profanity-im.github.io",
@@ -1597,7 +1677,7 @@
    "libpurple0",
    "telepathy-haze"
   ],
-  "installed_kb": 120,
+  "installed_kb": 44,
   "size": 15366,
   "maintainer": "elPytel",
   "upstream": "",
@@ -1617,7 +1697,7 @@
   "depends": [
    "python3.11"
   ],
-  "installed_kb": 96,
+  "installed_kb": 48,
   "size": 15182,
   "maintainer": "elPytel",
   "upstream": "",
@@ -1642,7 +1722,7 @@
    "python3.11",
    "libsdl2 (>= 2.30)"
   ],
-  "installed_kb": 3924,
+  "installed_kb": 3868,
   "size": 524692,
   "maintainer": "elPytel",
   "upstream": "https://github.com/py-sdl/py-sdl2",
@@ -1663,7 +1743,7 @@
    "libc6 (>= 2.5)",
    "curl"
   ],
-  "installed_kb": 72284,
+  "installed_kb": 71332,
   "size": 23758378,
   "maintainer": "elPytel",
   "upstream": "",
@@ -1683,7 +1763,7 @@
   "depends": [
    "libc6 (>= 2.5)"
   ],
-  "installed_kb": 884,
+  "installed_kb": 844,
   "size": 438264,
   "maintainer": "elPytel",
   "upstream": "https://bellard.org/quickjs/",
@@ -1703,7 +1783,7 @@
   "depends": [
    "python3.11"
   ],
-  "installed_kb": 2208,
+  "installed_kb": 2032,
   "size": 584702,
   "maintainer": "elPytel (build of upstream ranger by Roman Zimbelmann and contributors)",
   "upstream": "https://ranger.fm/",
@@ -1727,7 +1807,7 @@
   "depends": [
    "libc6"
   ],
-  "installed_kb": 4120,
+  "installed_kb": 4072,
   "size": 1797274,
   "maintainer": "elPytel (build of upstream ripgrep by Andrew Gallant and contributors)",
   "upstream": "https://github.com/BurntSushi/ripgrep",
@@ -1749,7 +1829,7 @@
   "depends": [
    "libc6 (>= 2.5)"
   ],
-  "installed_kb": 660,
+  "installed_kb": 608,
   "size": 372844,
   "maintainer": "elPytel (build of upstream rsync by Andrew Tridgell, Wayne Davison and contributors)",
   "upstream": "https://rsync.samba.org",
@@ -1772,7 +1852,7 @@
    "libc6 (>= 2.5)",
    "libncurses5"
   ],
-  "installed_kb": 464,
+  "installed_kb": 412,
   "size": 241984,
   "maintainer": "elPytel (build of GNU screen)",
   "upstream": "https://www.gnu.org/software/screen",
@@ -1797,7 +1877,7 @@
    "gstreamer0.10-plugins-camera",
    "libomap3cam"
   ],
-  "installed_kb": 104,
+  "installed_kb": 40,
   "size": 19462,
   "maintainer": "elPytel",
   "upstream": "",
@@ -1819,7 +1899,7 @@
    "libncurses5 (>= 5.7)",
    "curl"
   ],
-  "installed_kb": 508,
+  "installed_kb": 420,
   "size": 102626,
   "maintainer": "elPytel",
   "upstream": "",
@@ -1846,8 +1926,8 @@
    "sfeed (>= 2.4-1maemo4)",
    "curl"
   ],
-  "installed_kb": 124,
-  "size": 29802,
+  "installed_kb": 52,
+  "size": 29800,
   "maintainer": "elPytel",
   "upstream": "this",
   "file": "sfeed-hildon_0.1-1maemo4_armel.deb",
@@ -1870,7 +1950,7 @@
    "libgtk2.0-0",
    "libhildon1"
   ],
-  "installed_kb": 6604,
+  "installed_kb": 6528,
   "size": 3115042,
   "maintainer": "elPytel (build of upstream puzzles by Simon Tatham)",
   "upstream": "https://www.chiark.greenend.org.uk/~sgtatham/puzzles/",
@@ -1892,7 +1972,7 @@
   "depends": [
    "libc6 (>= 2.5)"
   ],
-  "installed_kb": 14784,
+  "installed_kb": 14744,
   "size": 6486192,
   "maintainer": "elPytel",
   "upstream": "",
@@ -1912,7 +1992,7 @@
   "depends": [
    "libc6 (>= 2.5)"
   ],
-  "installed_kb": 248,
+  "installed_kb": 208,
   "size": 91126,
   "maintainer": "elPytel",
   "upstream": "",
@@ -1934,7 +2014,7 @@
   "depends": [
    "libc6"
   ],
-  "installed_kb": 1232,
+  "installed_kb": 1192,
   "size": 515060,
   "maintainer": "elPytel (build of upstream Stockfish by the Stockfish developers)",
   "upstream": "https://github.com/official-stockfish/Stockfish",
@@ -1954,7 +2034,7 @@
   "depends": [
    "libc6 (>= 2.5)"
   ],
-  "installed_kb": 1048,
+  "installed_kb": 1000,
   "size": 401364,
   "maintainer": "elPytel (build of upstream strace by the strace project)",
   "upstream": "https://strace.io",
@@ -1974,7 +2054,7 @@
   "depends": [
    "ncurses-base"
   ],
-  "installed_kb": 52,
+  "installed_kb": 12,
   "size": 5450,
   "maintainer": "elPytel",
   "upstream": "",
@@ -1997,7 +2077,7 @@
    "libc6 (>= 2.5)",
    "git"
   ],
-  "installed_kb": 828,
+  "installed_kb": 768,
   "size": 294194,
   "maintainer": "elPytel (build of upstream tig by Jonas Fonseca and contributors)",
   "upstream": "https://jonas.github.io/tig",
@@ -2021,7 +2101,7 @@
    "pulseaudio-utils",
    "terminfo-256color"
   ],
-  "installed_kb": 688,
+  "installed_kb": 600,
   "size": 471670,
   "maintainer": "elPytel",
   "upstream": "https://github.com/WollyMonjac/Tiny-2.1",
@@ -2042,7 +2122,7 @@
    "libc6 (>= 2.5)",
    "libncurses5 (>= 5.7)"
   ],
-  "installed_kb": 1344,
+  "installed_kb": 1260,
   "size": 540230,
   "maintainer": "elPytel (build of upstream tmux by Nicholas Marriott and contributors)",
   "upstream": "https://github.com/tmux/tmux",
@@ -2063,7 +2143,7 @@
    "libc6 (>= 2.5)",
    "libncurses5 (>= 5.7)"
   ],
-  "installed_kb": 136,
+  "installed_kb": 52,
   "size": 23416,
   "maintainer": "elPytel",
   "upstream": "https://github.com/xorg62/tty-clock",
@@ -2086,7 +2166,7 @@
    "libc6 (>= 2.5)",
    "libncurses5 (>= 5.7)"
   ],
-  "installed_kb": 31736,
+  "installed_kb": 31300,
   "size": 7571942,
   "maintainer": "elPytel",
   "upstream": "https://www.vim.org",
@@ -2107,7 +2187,7 @@
    "libc6 (>= 2.5)",
    "libsdl1.2"
   ],
-  "installed_kb": 264,
+  "installed_kb": 188,
   "size": 105738,
   "maintainer": "elPytel",
   "upstream": "",
@@ -2128,7 +2208,7 @@
    "libc6 (>= 2.5)",
    "curl"
   ],
-  "installed_kb": 11140,
+  "installed_kb": 11028,
   "size": 5571048,
   "maintainer": "elPytel (build of upstream WeeChat by Sébastien Helleu)",
   "upstream": "https://weechat.org",
@@ -2149,7 +2229,7 @@
    "libc6 (>= 2.5)",
    "curl"
   ],
-  "installed_kb": 3832,
+  "installed_kb": 3776,
   "size": 1910590,
   "maintainer": "elPytel",
   "upstream": "",
@@ -2171,7 +2251,7 @@
   "depends": [
    "libc6 (>= 2.5)"
   ],
-  "installed_kb": 276,
+  "installed_kb": 228,
   "size": 89128,
   "maintainer": "elPytel (build of upstream newt by Red Hat and contributors)",
   "upstream": "https://pagure.io/newt",
@@ -2193,8 +2273,8 @@
   "depends": [
    "libc6 (>= 2.5)"
   ],
-  "installed_kb": 3180,
-  "size": 1325954,
+  "installed_kb": 3140,
+  "size": 1325952,
   "maintainer": "elPytel (build of upstream wireguard-go and wireguard-tools by Jason A. Donenfeld)",
   "upstream": "https://www.wireguard.com",
   "file": "wireguard-go_0.0.20250522-1maemo1_armel.deb",
@@ -2214,7 +2294,7 @@
    "libc6 (>= 2.5)",
    "zlib1g"
   ],
-  "installed_kb": 864,
+  "installed_kb": 776,
   "size": 273634,
   "maintainer": "elPytel",
   "upstream": "https://github.com/davidgiven/wordgrinder",
@@ -2236,7 +2316,7 @@
   "depends": [
    "libc6 (>= 2.5)"
   ],
-  "installed_kb": 1832,
+  "installed_kb": 1784,
   "size": 863042,
   "maintainer": "elPytel",
   "upstream": "https://gitlab.gnome.org/GNOME/libxml2",
