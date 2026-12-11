@@ -47,10 +47,13 @@ Modern software for the phone (curl 8, git, Python 3.11, mutt, gPodder, tools): 
 
 ```bash
 echo "deb https://n900-resurrection.github.io/n900-repository fremantle main" > /etc/apt/sources.list.d/n900.list
-apt-get update
+apt-get update                                        # warns NO_PUBKEY until the key is installed
+apt-get --force-yes install n900-repository-keyring   # the signing key, the only unverified install
+apt-get update                                        # no warning now
+apt-key finger                                        # check the fingerprint, see below
 apt-get install htop3
 ```
 
-The repository is **not signed yet**: apt asks you to confirm packages without verification (answer yes, or `--force-yes`). For the Application Manager you can also open the [install file]({{ '/guide/install-files/' | relative_url }}) of this repository from the file manager. The details, the Fast Application Manager and troubleshooting
+The repository is **signed**. The fingerprint of its key is `958D BB91 E29A 63EB 0974  0544 2F16 3162 3EDA D16B` ("N900 Resurrection repository"); compare it with the output of `apt-key finger`. More in [A signed repository for the N900]({{ site.baseurl }}{% post_url 2026-12-11-a-signed-repository-for-the-n900 %}). For the Application Manager you can also open the [install file]({{ '/guide/install-files/' | relative_url }}) of this repository from the file manager. The details, the Fast Application Manager and troubleshooting
 (`apt-transport-curl-check`) are in [Using the N900 repository on the phone]({{ site.baseurl }}{% post_url 2026-11-14-using-the-n900-repository %}).
 

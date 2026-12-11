@@ -82,7 +82,7 @@ Start **Audiobooks** from the menu. On the first start it asks for the address o
 
 ## What is missing
 
-- **Podcasts** are listed by the server but cannot be played yet: an episode has to be chosen.
+- **Podcasts** work since version 0.7.0, and since 0.8.0 a podcast is listened to like a book whose **chapters are the episodes**: the list of a podcast opens at the episode you are on, and when one ends the next one goes on by itself (the player has the buttons, a list and a slider for the episodes, one for the whole podcast, and the next episode is downloaded while you listen). The order (oldest first or newest first) is in the menu.
 - A book on the card cannot be played **without the server** yet, because the position is kept with a session on the server. It is the next thing to do (and then the position would be sent when the phone is back on the network).
 - Bookmarks, the speed of reading and a fade-out at the end of the sleep timer.
 

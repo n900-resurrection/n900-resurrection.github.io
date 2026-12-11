@@ -2,23 +2,26 @@
  {
   "name": "abs-client",
   "title": "Audiobookshelf client",
-  "version": "0.5.0-1maemo1",
+  "version": "0.8.0-1maemo1",
   "section": "user/multimedia",
   "short": "A client for an Audiobookshelf server (touch window and terminal): browse, listen, download, keep the position in sync",
-  "description": "Audiobooks (a touch window in the menu) and abs-cli (the terminal) log in to your Audiobookshelf server (the token is kept in ~/.config/abs-client/config.json with mode 600, the password is not),\nlists and searches the libraries, shows what you are listening to and plays a book with cmus: the files of the book are downloaded to the memory card\n(MyDocs/Audiobooks/author/title, with the cover, visible in the file manager; the next file is fetched while you listen) and abs-cli download keeps a whole\nbook for later without the network. The position is reported to the server every minute and when you stop, so you continue where you left off on any\ndevice. Books made of several files are one book with one position.\nStart with: abs-cli login http://server:13378/audiobookshelf USER. Python only, the standard library, no other dependencies. MIT.",
+  "description": "Audiobooks (a touch window in the menu) and abs-cli (the terminal) log in to your Audiobookshelf server (the token is kept in ~/.config/abs-client/config.json with mode 600, the password is not),\nlists and searches the libraries, shows what you are listening to and plays a book with cmus: the files of the book are downloaded to the memory card\n(MyDocs/Audiobooks/author/title, with the cover, visible in the file manager; the next file is fetched while you listen) and abs-cli download keeps a whole\nbook for later without the network. The position is reported to the server every minute and when you stop, so you continue where you left off on any\ndevice. Books made of several files are one book with one position. Podcast libraries work as well: a podcast is played like a book whose chapters are the episodes, and the next episode goes on by itself (abs-cli info PODCAST numbers the episodes).\nStart with: abs-cli login http://server:13378/audiobookshelf USER. Python only, the standard library, no other dependencies. MIT.",
   "depends": [
    "python3.11",
    "python3-hildonlite (>= 0.5.0)",
    "cmus",
    "screen"
   ],
-  "installed_kb": 184,
-  "size": 47352,
+  "installed_kb": 212,
+  "size": 55576,
   "maintainer": "elPytel",
   "upstream": "",
-  "file": "abs-client_0.5.0-1maemo1_armel.deb",
-  "url": "https://n900-resurrection.github.io/n900-repository/pool/main/abs-client/abs-client_0.5.0-1maemo1_armel.deb",
-  "other_versions": [],
+  "file": "abs-client_0.8.0-1maemo1_armel.deb",
+  "url": "https://n900-resurrection.github.io/n900-repository/pool/main/abs-client/abs-client_0.8.0-1maemo1_armel.deb",
+  "other_versions": [
+   "0.6.1-1maemo1",
+   "0.5.0-1maemo1"
+  ],
   "icon": "/assets/packages/icons/abs-client.png",
   "install": true
  },
@@ -167,6 +170,26 @@
   "install": false
  },
  {
+  "name": "arp-scan",
+  "title": "arp-scan",
+  "version": "1.10.0-1maemo1",
+  "section": "user/network",
+  "short": "arp-scan 1.10.0: find the devices of the local network",
+  "description": "arp-scan asks every address of the local network by ARP and lists who answers, with the maker of the network card. Needs root: arp-scan -I wlan0 --localnet\nUse it only on networks you manage or are allowed to test.\nUpstream: https://github.com/royhills/arp-scan",
+  "depends": [
+   "libc6 (>= 2.5)"
+  ],
+  "installed_kb": 1716,
+  "size": 656976,
+  "maintainer": "elPytel (build of upstream arp-scan by Roy Hills)",
+  "upstream": "https://github.com/royhills/arp-scan",
+  "file": "arp-scan_1.10.0-1maemo1_armel.deb",
+  "url": "https://n900-resurrection.github.io/n900-repository/pool/main/arp-scan/arp-scan_1.10.0-1maemo1_armel.deb",
+  "other_versions": [],
+  "icon": "/assets/packages/icons/arp-scan.png",
+  "install": true
+ },
+ {
   "name": "bash5",
   "title": "Bash 5",
   "version": "5.3-1maemo1",
@@ -266,7 +289,7 @@
    "xserver-xorg-input-evdev-mouse"
   ],
   "installed_kb": 88,
-  "size": 34526,
+  "size": 34586,
   "maintainer": "elPytel",
   "upstream": "",
   "file": "bt-kbmouse_0.1-1maemo1_armel.deb",
@@ -502,7 +525,7 @@
    "copyparty (>= 1.20.26-1maemo2)"
   ],
   "installed_kb": 48,
-  "size": 20022,
+  "size": 20032,
   "maintainer": "elPytel",
   "upstream": "this",
   "file": "copyparty-hildon_0.1-1maemo1_armel.deb",
@@ -576,6 +599,26 @@
   "url": "https://n900-resurrection.github.io/n900-repository/pool/main/dialog/dialog_1.3-20260721-1maemo1_armel.deb",
   "other_versions": [],
   "icon": "/assets/packages/icons/dialog.png",
+  "install": true
+ },
+ {
+  "name": "drill",
+  "title": "drill",
+  "version": "1.8.4-1maemo1",
+  "section": "user/network",
+  "short": "drill 1.8.4: DNS queries like dig (from ldns)",
+  "description": "drill asks a DNS server and shows the whole answer, with DNSSEC (-D) and tracing from the root (-T). A small replacement for dig.\nUse it only on networks you manage or are allowed to test.\nUpstream: https://nlnetlabs.nl/projects/ldns/",
+  "depends": [
+   "libc6 (>= 2.5)"
+  ],
+  "installed_kb": 2836,
+  "size": 1404768,
+  "maintainer": "elPytel (build of upstream drill by NLnet Labs)",
+  "upstream": "https://nlnetlabs.nl/projects/ldns/",
+  "file": "drill_1.8.4-1maemo1_armel.deb",
+  "url": "https://n900-resurrection.github.io/n900-repository/pool/main/drill/drill_1.8.4-1maemo1_armel.deb",
+  "other_versions": [],
+  "icon": "/assets/packages/icons/drill.png",
   "install": true
  },
  {
@@ -691,7 +734,7 @@
  {
   "name": "gothi",
   "title": "gothi",
-  "version": "0.15.0-1maemo1",
+  "version": "0.16.0-1maemo1",
   "section": "user/utilities",
   "short": "A Flipper Zero style interface: menu, clock, battery, animations (keyboard and touch)",
   "description": "gothi shows the 128x64 one-bit screen of the Flipper Zero with its original graphics and six keys: with the keyboard slid out the screen fills the display and the arrows, Enter and Backspace control it, with the keyboard closed there is a cross and a Back button for the touch screen. Applications: clock, battery, key test, a player of the firmware animations. Colour and screen size are set in Settings.\nWritten in Python 3 (SDL 2 through PySDL2). The graphics of the Flipper Zero firmware (GPL-3.0, Flipper Devices Inc.) are included; this package is not affiliated with Flipper Devices.\nUpstream: https://github.com/n900-resurrection/n900-gothi",
@@ -701,13 +744,14 @@
    "libsdl2 (>= 2.30)"
   ],
   "installed_kb": 4620,
-  "size": 695930,
+  "size": 696606,
   "maintainer": "elPytel",
   "upstream": "https://github.com/n900-resurrection/n900-gothi",
-  "file": "gothi_0.15.0-1maemo1_armel.deb",
-  "url": "https://n900-resurrection.github.io/n900-repository/pool/main/gothi/gothi_0.15.0-1maemo1_armel.deb",
+  "file": "gothi_0.16.0-1maemo1_armel.deb",
+  "url": "https://n900-resurrection.github.io/n900-repository/pool/main/gothi/gothi_0.16.0-1maemo1_armel.deb",
   "other_versions": [
    "0.8.1-1maemo1",
+   "0.15.0-1maemo1",
    "0.12.0-1maemo1"
   ],
   "icon": "/assets/packages/icons/gothi.png",
@@ -738,28 +782,32 @@
  {
   "name": "gothi-fmtx",
   "title": "gothi: FM transmitter",
-  "version": "0.2.0-1maemo1",
+  "version": "0.3.0-1maemo1",
   "section": "user/utilities",
-  "short": "Module for gothi: control the FM transmitter",
-  "description": "Adds three entries to gothi (restart gothi after the installation): FM transmitter (one screen: on/off with ON AIR, the frequency with Left and Right in 100 kHz steps, the station name), FM station name and FM radio text (RDS, typed on the keyboard).\nSafeguards: every start asks for a confirmation, and an automatic switch-off (30 minutes, changeable) runs even when gothi is closed. It uses fmtx_client of the package fmtx-middleware and does not increase the transmitter power.\nTransmit only where it is allowed: the frequency range that the phone reports is a limit of the hardware, not a permission.\nUpstream: https://github.com/n900-resurrection/nokia-n900-apps",
+  "short": "Module for gothi: control the FM transmitter, find a free FM channel with the receiver",
+  "description": "Adds five entries to gothi (restart gothi after the installation): FM transmitter (one screen: on/off with ON AIR, the frequency with Left and Right in 100 kHz steps, the station name), FM station name and FM radio text (RDS, typed on the keyboard), FM free channel (the receiver listens on every channel and shows where nothing is heard, so the transmitter is clean there; the headset is the antenna; it never transmits; the result is saved) and FM use free channel (sets the transmitter to the next saved free channel, it stays off). The same is the command fm-scan.\nSafeguards: every start asks for a confirmation, and an automatic switch-off (30 minutes, changeable) runs even when gothi is closed. It uses fmtx_client of the package fmtx-middleware and does not increase the transmitter power.\nTransmit only where it is allowed: the frequency range that the phone reports is a limit of the hardware, not a permission.\nUpstream: https://github.com/n900-resurrection/nokia-n900-apps",
   "depends": [
    "gothi (>= 0.9.0)",
-   "fmtx-middleware"
+   "fmtx-middleware",
+   "python3.11",
+   "n900-fmrx-enabler"
   ],
-  "installed_kb": 12,
-  "size": 1778,
+  "installed_kb": 108,
+  "size": 39154,
   "maintainer": "elPytel",
   "upstream": "https://github.com/n900-resurrection/nokia-n900-apps",
-  "file": "gothi-fmtx_0.2.0-1maemo1_armel.deb",
-  "url": "https://n900-resurrection.github.io/n900-repository/pool/main/gothi-fmtx/gothi-fmtx_0.2.0-1maemo1_armel.deb",
-  "other_versions": [],
+  "file": "gothi-fmtx_0.3.0-1maemo1_armel.deb",
+  "url": "https://n900-resurrection.github.io/n900-repository/pool/main/gothi-fmtx/gothi-fmtx_0.3.0-1maemo1_armel.deb",
+  "other_versions": [
+   "0.2.0-1maemo1"
+  ],
   "icon": "/assets/packages/icons/gothi-fmtx.png",
   "install": true
  },
  {
   "name": "gothi-gps",
   "title": "gothi: GPS",
-  "version": "0.3.0-1maemo1",
+  "version": "0.3.1-1maemo1",
   "section": "user/utilities",
   "short": "Modules for gothi: GPS data, A-GPS and a track recorder with GPX export",
   "description": "Adds the entry GPS to the menu Modules of gothi (restart gothi after the installation): the screen shows whether the GPS has a fix, the satellites in view and in use and, with a fix, the position, altitude, speed and track. The GPS is switched on while the page is open and off when you leave it.\nThe entry GPS track records where you went (in the background, also when gothi is closed or the screen is off) into ~/MyDocs/gothi/tracks and exports the track as a GPX file; it lists the tracks with statistics.\nIt needs a view of the sky (it does not work in a flat). The GPS is started with the satellite method only, nothing is sent to a server. The system switch of the GPS (Settings, Location) is turned on for the time of the run and put back afterwards.\nUpstream: https://github.com/n900-resurrection/nokia-n900-apps",
@@ -769,12 +817,13 @@
    "python3.11"
   ],
   "installed_kb": 52,
-  "size": 12430,
+  "size": 12544,
   "maintainer": "elPytel",
   "upstream": "https://github.com/n900-resurrection/nokia-n900-apps",
-  "file": "gothi-gps_0.3.0-1maemo1_armel.deb",
-  "url": "https://n900-resurrection.github.io/n900-repository/pool/main/gothi-gps/gothi-gps_0.3.0-1maemo1_armel.deb",
+  "file": "gothi-gps_0.3.1-1maemo1_armel.deb",
+  "url": "https://n900-resurrection.github.io/n900-repository/pool/main/gothi-gps/gothi-gps_0.3.1-1maemo1_armel.deb",
   "other_versions": [
+   "0.3.0-1maemo1",
    "0.1.0-1maemo1"
   ],
   "icon": "/assets/packages/icons/gothi-gps.png",
@@ -792,7 +841,7 @@
    "python3.11"
   ],
   "installed_kb": 72,
-  "size": 20472,
+  "size": 20524,
   "maintainer": "elPytel",
   "upstream": "https://github.com/n900-resurrection/nokia-n900-apps",
   "file": "gothi-ir_0.2.0-1maemo1_armel.deb",
@@ -801,6 +850,30 @@
    "0.1.2-1maemo1"
   ],
   "icon": "/assets/packages/icons/gothi-ir.png",
+  "install": true
+ },
+ {
+  "name": "gothi-net",
+  "title": "gothi: network tools",
+  "version": "0.1.0-1maemo1",
+  "section": "user/utilities",
+  "short": "Modules for gothi: who is on the network, speed test, route",
+  "description": "Adds three entries to gothi (restart gothi after the installation): Who is on the net (arp-scan of the Wi-Fi network), Speed test (iperf3 to a machine running iperf3 -s) and Route (mtr).\nInstalls one narrow sudo rule so that the normal user may run exactly 'arp-scan -I wlan0 --localnet --plain'.\nUse it only on networks you manage or are allowed to test.",
+  "depends": [
+   "gothi (>= 0.9.0)",
+   "python3.11",
+   "arp-scan",
+   "iperf3",
+   "mtr"
+  ],
+  "installed_kb": 20,
+  "size": 3324,
+  "maintainer": "elPytel",
+  "upstream": "",
+  "file": "gothi-net_0.1.0-1maemo1_armel.deb",
+  "url": "https://n900-resurrection.github.io/n900-repository/pool/main/gothi-net/gothi-net_0.1.0-1maemo1_armel.deb",
+  "other_versions": [],
+  "icon": "/assets/packages/icons/gothi-net.png",
   "install": true
  },
  {
@@ -864,6 +937,28 @@
   "url": "https://n900-resurrection.github.io/n900-repository/pool/main/gothi-tiny/gothi-tiny_0.1.0-1maemo1_armel.deb",
   "other_versions": [],
   "icon": "/assets/packages/icons/gothi-tiny.png",
+  "install": true
+ },
+ {
+  "name": "gothi-wardrive",
+  "title": "gothi: wardriving",
+  "version": "0.1.0-1maemo1",
+  "section": "user/utilities",
+  "short": "Record Wi-Fi networks with their GPS position (passive; no screens yet)",
+  "description": "A background session that scans for Wi-Fi networks every few seconds and stores each with the place where its signal was the strongest, in MyDocs/gothi/wardrive.\nThis version has no screens in gothi yet; as the user: python3 /opt/gothi/modules/wardrive/wardrive_run.py start, status, stop.\nPassive only: nothing connects and nothing is uploaded. A list of network names with places is personal data: think before you share it.",
+  "depends": [
+   "gothi (>= 0.12.0)",
+   "gothi-gps (>= 0.3.1)",
+   "python3.11"
+  ],
+  "installed_kb": 16,
+  "size": 6330,
+  "maintainer": "elPytel",
+  "upstream": "",
+  "file": "gothi-wardrive_0.1.0-1maemo1_armel.deb",
+  "url": "https://n900-resurrection.github.io/n900-repository/pool/main/gothi-wardrive/gothi-wardrive_0.1.0-1maemo1_armel.deb",
+  "other_versions": [],
+  "icon": "/assets/packages/icons/gothi-wardrive.png",
   "install": true
  },
  {
@@ -956,7 +1051,7 @@
    "curl"
   ],
   "installed_kb": 68,
-  "size": 33474,
+  "size": 33482,
   "maintainer": "elPytel",
   "upstream": "this",
   "file": "ical-sync_0.1-1maemo2_armel.deb",
@@ -965,6 +1060,47 @@
    "0.1-1maemo1"
   ],
   "icon": "/assets/packages/icons/ical-sync.png",
+  "install": true
+ },
+ {
+  "name": "iftop",
+  "title": "iftop",
+  "version": "1.0pre4-1maemo1",
+  "section": "user/network",
+  "short": "iftop 1.0pre4: who is moving the most data on an interface",
+  "description": "iftop shows the connections of an interface sorted by the bandwidth they use, like top for the network. Needs root: iftop -i wlan0\nUse it only on networks you manage or are allowed to test.\nUpstream: https://www.ex-parrot.com/pdw/iftop/",
+  "depends": [
+   "libc6 (>= 2.5)",
+   "libncurses5 (>= 5.7)"
+  ],
+  "installed_kb": 252,
+  "size": 117960,
+  "maintainer": "elPytel (build of upstream iftop by Paul Warren and Chris Lightfoot)",
+  "upstream": "https://www.ex-parrot.com/pdw/iftop/",
+  "file": "iftop_1.0pre4-1maemo1_armel.deb",
+  "url": "https://n900-resurrection.github.io/n900-repository/pool/main/iftop/iftop_1.0pre4-1maemo1_armel.deb",
+  "other_versions": [],
+  "icon": "/assets/packages/icons/iftop.png",
+  "install": true
+ },
+ {
+  "name": "iperf3",
+  "title": "iperf3",
+  "version": "3.19.1-1maemo1",
+  "section": "user/network",
+  "short": "iperf3 3.19.1: measure the real throughput between two machines",
+  "description": "iperf3 measures TCP and UDP throughput: run 'iperf3 -s' on one machine and 'iperf3 -c ADDRESS' on the other (-R for the other direction).\nUse it only on networks you manage or are allowed to test.\nUpstream: https://software.es.net/iperf/",
+  "depends": [
+   "libc6 (>= 2.5)"
+  ],
+  "installed_kb": 2736,
+  "size": 1352906,
+  "maintainer": "elPytel (build of upstream iperf3 by ESnet)",
+  "upstream": "https://software.es.net/iperf/",
+  "file": "iperf3_3.19.1-1maemo1_armel.deb",
+  "url": "https://n900-resurrection.github.io/n900-repository/pool/main/iperf3/iperf3_3.19.1-1maemo1_armel.deb",
+  "other_versions": [],
+  "icon": "/assets/packages/icons/iperf3.png",
   "install": true
  },
  {
@@ -1196,7 +1332,7 @@
    "curl"
   ],
   "installed_kb": 64,
-  "size": 23402,
+  "size": 23420,
   "maintainer": "elPytel",
   "upstream": "this",
   "file": "llama-chat_0.1-1maemo3_armel.deb",
@@ -1228,6 +1364,27 @@
    "0.0.20240529-1maemo2"
   ],
   "icon": "/assets/packages/icons/llama2c.png",
+  "install": true
+ },
+ {
+  "name": "llm-chat",
+  "title": "LLM Chat",
+  "version": "0.1.0-1maemo1",
+  "section": "user/network",
+  "short": "A chat with a language model (OpenAI-compatible servers, Anthropic): a touch window and a terminal client, streamed answers, conversations kept offline",
+  "description": "LLM Chat (a touch window in the menu) and llm-cli (the terminal) talk to a language model through its API. Two kinds of API are supported: OpenAI-compatible\n(OpenAI, Z.AI, OpenRouter, Groq, and Ollama or llama.cpp on your own network) and Anthropic. You keep several profiles (an address, a model and a key) and switch\nbetween them. Answers appear as they arrive and can be cancelled; the conversations, the unsent drafts and the settings stay on the phone, and a conversation\ncan be exported as a text file to MyDocs/LLMChat. The system prompt asks for plain text, because the phone cannot show Markdown, tables or emoji (it can be turned off).\nThe keys are kept in ~/.config/llm-chat/config.json with mode 600. Python only, the standard library, no other dependencies. MIT.\nInspired by n900-zai-chat by alexex1993.\nStart with: llm-cli add NAME --preset openai (or anthropic, zai, ollama), then llm-cli chat, or open LLM Chat from the menu.",
+  "depends": [
+   "python3.11",
+   "python3-hildonlite (>= 0.5.0)"
+  ],
+  "installed_kb": 104,
+  "size": 29356,
+  "maintainer": "elPytel",
+  "upstream": "",
+  "file": "llm-chat_0.1.0-1maemo1_armel.deb",
+  "url": "https://n900-resurrection.github.io/n900-repository/pool/main/llm-chat/llm-chat_0.1.0-1maemo1_armel.deb",
+  "other_versions": [],
+  "icon": "/assets/packages/icons/llm-chat.png",
   "install": true
  },
  {
@@ -1386,6 +1543,27 @@
   "install": true
  },
  {
+  "name": "mtr",
+  "title": "mtr",
+  "version": "0.96-1maemo1",
+  "section": "user/network",
+  "short": "mtr 0.96: traceroute and ping in one",
+  "description": "mtr shows every hop on the way to a host with its loss and latency, continuously. mtr-packet is installed setuid root (as ping is), so the normal user can run mtr.\nUse it only on networks you manage or are allowed to test.\nUpstream: https://github.com/traviscross/mtr",
+  "depends": [
+   "libc6 (>= 2.5)",
+   "libncurses5 (>= 5.7)"
+  ],
+  "installed_kb": 116,
+  "size": 47914,
+  "maintainer": "elPytel (build of upstream mtr by the mtr authors)",
+  "upstream": "https://github.com/traviscross/mtr",
+  "file": "mtr_0.96-1maemo1_armel.deb",
+  "url": "https://n900-resurrection.github.io/n900-repository/pool/main/mtr/mtr_0.96-1maemo1_armel.deb",
+  "other_versions": [],
+  "icon": "/assets/packages/icons/mtr.png",
+  "install": true
+ },
+ {
   "name": "mutt",
   "title": "Mutt",
   "version": "2.4.3-1maemo3",
@@ -1427,7 +1605,7 @@
    "mutt"
   ],
   "installed_kb": 72,
-  "size": 29406,
+  "size": 29456,
   "maintainer": "elPytel",
   "upstream": "",
   "file": "mutt-hildon_0.4-1maemo1_armel.deb",
@@ -1438,6 +1616,26 @@
    "0.1-1maemo1"
   ],
   "icon": "/assets/packages/icons/mutt-hildon.png",
+  "install": true
+ },
+ {
+  "name": "n900-repository-keyring",
+  "title": "N900 repository key",
+  "version": "2026.12-1maemo1",
+  "section": "user/system",
+  "short": "The signing key of the N900 Resurrection apt repository",
+  "description": "Adds the public key 3EDAD16B of the N900 Resurrection repository to apt, so that apt can check the signature of its package lists and installs without --force-yes.\nRemoving the package removes the key.",
+  "depends": [
+   "libc6 (>= 2.5)"
+  ],
+  "installed_kb": 4,
+  "size": 1964,
+  "maintainer": "elPytel",
+  "upstream": "",
+  "file": "n900-repository-keyring_2026.12-1maemo1_armel.deb",
+  "url": "https://n900-resurrection.github.io/n900-repository/pool/main/n900-repository-keyring/n900-repository-keyring_2026.12-1maemo1_armel.deb",
+  "other_versions": [],
+  "icon": "/assets/packages/icons/n900-repository-keyring.png",
   "install": true
  },
  {
@@ -1482,6 +1680,46 @@
   "install": true
  },
  {
+  "name": "netinfo",
+  "title": "netinfo",
+  "version": "0.1.0-1maemo1",
+  "section": "user/network",
+  "short": "The network of the phone on one screen: addresses, gateway, DNS, Wi-Fi signal, public address",
+  "description": "netinfo prints the addresses of the interfaces, the gateway, the DNS servers of the network, the Wi-Fi network with its channel and signal, and with --public the address under which the internet sees you (it asks https://api.ipify.org for it; without --public nothing leaves the phone). The Wi-Fi key is never shown.\nIn gothi it appears as the module Network info, which also asks for the public address.",
+  "depends": [
+   "python3.11"
+  ],
+  "installed_kb": 12,
+  "size": 3120,
+  "maintainer": "elPytel",
+  "upstream": "",
+  "file": "netinfo_0.1.0-1maemo1_armel.deb",
+  "url": "https://n900-resurrection.github.io/n900-repository/pool/main/netinfo/netinfo_0.1.0-1maemo1_armel.deb",
+  "other_versions": [],
+  "icon": "/assets/packages/icons/netinfo.png",
+  "install": true
+ },
+ {
+  "name": "nmap7",
+  "title": "nmap 7",
+  "version": "7.98-1maemo1",
+  "section": "user/network",
+  "short": "nmap 7.98: network and port scanner (nmap7, ncat7, nping7)",
+  "description": "A current nmap with its scripts, service detection and TLS (OpenSSL 3), installed next to the nmap 5.50 of the phone: the commands are nmap7, ncat7 and nping7.\nRaw scans need root. Use it only on networks you manage or are allowed to test.\nUpstream: https://nmap.org",
+  "depends": [
+   "libc6 (>= 2.5)"
+  ],
+  "installed_kb": 39456,
+  "size": 12525378,
+  "maintainer": "elPytel (build of upstream nmap by the Nmap project)",
+  "upstream": "https://nmap.org",
+  "file": "nmap7_7.98-1maemo1_armel.deb",
+  "url": "https://n900-resurrection.github.io/n900-repository/pool/main/nmap7/nmap7_7.98-1maemo1_armel.deb",
+  "other_versions": [],
+  "icon": "/assets/packages/icons/nmap7.png",
+  "install": true
+ },
+ {
   "name": "notpipe-hildon",
   "title": "NotPipe (YouTube client)",
   "version": "0.1-1maemo5",
@@ -1496,7 +1734,7 @@
    "ffmpeg"
   ],
   "installed_kb": 80,
-  "size": 25962,
+  "size": 25972,
   "maintainer": "elPytel",
   "upstream": "this",
   "file": "notpipe-hildon_0.1-1maemo5_armel.deb",
@@ -1600,20 +1838,21 @@
  {
   "name": "openssh",
   "title": "OpenSSH 10.6p2",
-  "version": "1:10.6p2-1maemo7",
+  "version": "1:10.6p2-1maemo8",
   "section": "user/network",
   "short": "OpenSSH 10.6p2 client and server (modern ciphers, OpenSSL 3), replaces the system OpenSSH 5.1",
-  "description": "OpenSSH 10.6p2 portable for Maemo 5 with a private static OpenSSL 3 and zlib, installed in /opt/openssh. It REPLACES the system OpenSSH 5.1 (openssh-client, openssh-server, openssh-common are removed when it is installed).\nInstall it only after the server was tried with openssh-switch (trial, then confirm): it needs your public key in /home/user/.ssh/authorized_keys or /root/.ssh/authorized_keys, because passwords are refused.\nClient: ssh, scp, sftp, ssh-keygen, ssh-add, ssh-agent (ed25519 keys, modern key exchange, works with current servers). Server: the upstart job sshd on port 22, keys only, root only with a key (see /opt/openssh/etc/sshd_config).\nThe sandbox of sshd is the rlimit one (the 2.6.28 kernel has no seccomp filter); not included: ssh-keyscan, ssh-copy-id.",
+  "description": "OpenSSH 10.6p2 portable for Maemo 5 with a private static OpenSSL 3 and zlib, installed in /opt/openssh. It REPLACES the system OpenSSH 5.1 (openssh-client, openssh-server, openssh-common are removed when it is installed).\nInstall it only after the server was tried with openssh-switch (trial, then confirm): it needs your public key in /home/user/.ssh/authorized_keys or /root/.ssh/authorized_keys, because passwords are refused.\nClient: ssh, scp, sftp, ssh-keygen, ssh-add, ssh-agent, ssh-keyscan, ssh-copy-id (ed25519 keys, modern key exchange, works with current servers). Server: the upstart job sshd on port 22, keys only, root only with a key (see /opt/openssh/etc/sshd_config).\nThe sandbox of sshd is the rlimit one (the 2.6.28 kernel has no seccomp filter).",
   "depends": [
    "libc6 (>= 2.5)"
   ],
-  "installed_kb": 25044,
-  "size": 11584156,
+  "installed_kb": 28284,
+  "size": 13137106,
   "maintainer": "elPytel (build of upstream OpenSSH by the OpenBSD project)",
   "upstream": "",
-  "file": "openssh_10.6p2-1maemo7_armel.deb",
-  "url": "https://n900-resurrection.github.io/n900-repository/pool/main/openssh/openssh_10.6p2-1maemo7_armel.deb",
+  "file": "openssh_10.6p2-1maemo8_armel.deb",
+  "url": "https://n900-resurrection.github.io/n900-repository/pool/main/openssh/openssh_10.6p2-1maemo8_armel.deb",
   "other_versions": [
+   "1:10.6p2-1maemo7",
    "1:10.6p2-1maemo5",
    "1:10.6p2-1maemo2",
    "10.6p2-1maemo1"
@@ -1698,7 +1937,7 @@
    "python3.11"
   ],
   "installed_kb": 48,
-  "size": 15182,
+  "size": 15210,
   "maintainer": "elPytel",
   "upstream": "",
   "file": "python3-hildonlite_0.5.0-1maemo1_armel.deb",
@@ -1927,7 +2166,7 @@
    "curl"
   ],
   "installed_kb": 52,
-  "size": 29800,
+  "size": 29812,
   "maintainer": "elPytel",
   "upstream": "this",
   "file": "sfeed-hildon_0.1-1maemo4_armel.deb",
@@ -2005,6 +2244,46 @@
   "install": true
  },
  {
+  "name": "snmpwalk",
+  "title": "snmpwalk",
+  "version": "5.9.4-1maemo1",
+  "section": "user/network",
+  "short": "net-snmp 5.9.4 client tools: snmpwalk, snmpget, snmpbulkwalk",
+  "description": "Read the counters and settings of managed switches, routers and printers over SNMP v1, v2c and v3, with the standard MIB files. Client tools only, nothing listens.\nExample: snmpwalk -v2c -c public ADDRESS system\nUse it only on networks you manage or are allowed to test.\nUpstream: http://www.net-snmp.org",
+  "depends": [
+   "libc6 (>= 2.5)"
+  ],
+  "installed_kb": 10944,
+  "size": 4811902,
+  "maintainer": "elPytel (build of upstream net-snmp by the Net-SNMP developers)",
+  "upstream": "http://www.net-snmp.org",
+  "file": "snmpwalk_5.9.4-1maemo1_armel.deb",
+  "url": "https://n900-resurrection.github.io/n900-repository/pool/main/snmpwalk/snmpwalk_5.9.4-1maemo1_armel.deb",
+  "other_versions": [],
+  "icon": "/assets/packages/icons/snmpwalk.png",
+  "install": true
+ },
+ {
+  "name": "socat",
+  "title": "socat",
+  "version": "1.8.0.3-1maemo1",
+  "section": "user/network",
+  "short": "socat 1.8.0.3: connect two data streams (TCP, UDP, TLS, serial, files)",
+  "description": "socat relays between almost any two things: TCP and UDP ports, TLS (OpenSSL 3), Unix sockets, serial lines, files and programs.\nUse it only on networks you manage or are allowed to test.\nUpstream: http://www.dest-unreach.org/socat/",
+  "depends": [
+   "libc6 (>= 2.5)"
+  ],
+  "installed_kb": 3768,
+  "size": 1836642,
+  "maintainer": "elPytel (build of upstream socat by Gerhard Rieger)",
+  "upstream": "http://www.dest-unreach.org/socat/",
+  "file": "socat_1.8.0.3-1maemo1_armel.deb",
+  "url": "https://n900-resurrection.github.io/n900-repository/pool/main/socat/socat_1.8.0.3-1maemo1_armel.deb",
+  "other_versions": [],
+  "icon": "/assets/packages/icons/socat.png",
+  "install": true
+ },
+ {
   "name": "stockfish",
   "title": "Stockfish",
   "version": "11-1maemo1",
@@ -2042,6 +2321,26 @@
   "url": "https://n900-resurrection.github.io/n900-repository/pool/main/strace/strace_6.19-1maemo1_armel.deb",
   "other_versions": [],
   "icon": "/assets/packages/icons/strace.png",
+  "install": true
+ },
+ {
+  "name": "tcpdump",
+  "title": "tcpdump",
+  "version": "4.99.5-1maemo1",
+  "section": "user/network",
+  "short": "tcpdump 4.99.5: capture and read network packets",
+  "description": "tcpdump with a current libpcap built in: shows the packets of an interface and saves them as .pcap files that Wireshark opens. Capturing needs root.\nUse it only on networks you manage or are allowed to test.\nUpstream: https://www.tcpdump.org",
+  "depends": [
+   "libc6 (>= 2.5)"
+  ],
+  "installed_kb": 1988,
+  "size": 886970,
+  "maintainer": "elPytel (build of upstream tcpdump by the Tcpdump Group)",
+  "upstream": "https://www.tcpdump.org",
+  "file": "tcpdump_4.99.5-1maemo1_armel.deb",
+  "url": "https://n900-resurrection.github.io/n900-repository/pool/main/tcpdump/tcpdump_4.99.5-1maemo1_armel.deb",
+  "other_versions": [],
+  "icon": "/assets/packages/icons/tcpdump.png",
   "install": true
  },
  {
