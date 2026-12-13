@@ -807,7 +807,7 @@
  {
   "name": "gothi-gps",
   "title": "gothi: GPS",
-  "version": "0.3.1-1maemo1",
+  "version": "0.3.2-1maemo1",
   "section": "user/utilities",
   "short": "Modules for gothi: GPS data, A-GPS and a track recorder with GPX export",
   "description": "Adds the entry GPS to the menu Modules of gothi (restart gothi after the installation): the screen shows whether the GPS has a fix, the satellites in view and in use and, with a fix, the position, altitude, speed and track. The GPS is switched on while the page is open and off when you leave it.\nThe entry GPS track records where you went (in the background, also when gothi is closed or the screen is off) into ~/MyDocs/gothi/tracks and exports the track as a GPX file; it lists the tracks with statistics.\nIt needs a view of the sky (it does not work in a flat). The GPS is started with the satellite method only, nothing is sent to a server. The system switch of the GPS (Settings, Location) is turned on for the time of the run and put back afterwards.\nUpstream: https://github.com/n900-resurrection/nokia-n900-apps",
@@ -817,12 +817,13 @@
    "python3.11"
   ],
   "installed_kb": 52,
-  "size": 12544,
+  "size": 12750,
   "maintainer": "elPytel",
   "upstream": "https://github.com/n900-resurrection/nokia-n900-apps",
-  "file": "gothi-gps_0.3.1-1maemo1_armel.deb",
-  "url": "https://n900-resurrection.github.io/n900-repository/pool/main/gothi-gps/gothi-gps_0.3.1-1maemo1_armel.deb",
+  "file": "gothi-gps_0.3.2-1maemo1_armel.deb",
+  "url": "https://n900-resurrection.github.io/n900-repository/pool/main/gothi-gps/gothi-gps_0.3.2-1maemo1_armel.deb",
   "other_versions": [
+   "0.3.1-1maemo1",
    "0.3.0-1maemo1",
    "0.1.0-1maemo1"
   ],
@@ -942,22 +943,24 @@
  {
   "name": "gothi-wardrive",
   "title": "gothi: wardriving",
-  "version": "0.1.0-1maemo1",
+  "version": "0.2.0-1maemo1",
   "section": "user/utilities",
-  "short": "Record Wi-Fi networks with their GPS position (passive; no screens yet)",
-  "description": "A background session that scans for Wi-Fi networks every few seconds and stores each with the place where its signal was the strongest, in MyDocs/gothi/wardrive.\nThis version has no screens in gothi yet; as the user: python3 /opt/gothi/modules/wardrive/wardrive_run.py start, status, stop.\nPassive only: nothing connects and nothing is uploaded. A list of network names with places is personal data: think before you share it.",
+  "short": "Record Wi-Fi networks with their GPS position (passive)",
+  "description": "A background session that scans for Wi-Fi networks every few seconds and stores each with the place where its signal was the strongest, in MyDocs/gothi/wardrive.\nIn gothi: Modules / Wardriving (session, statistics, list of networks, export as WiGLE CSV or KML).\nFrom a shell, as the user: python3 /opt/gothi/modules/wardrive/wardrive_run.py start, status, stop.\nPassive only: nothing connects and nothing is uploaded. A list of network names with places is personal data: think before you share it.",
   "depends": [
    "gothi (>= 0.12.0)",
    "gothi-gps (>= 0.3.1)",
    "python3.11"
   ],
-  "installed_kb": 16,
-  "size": 6330,
+  "installed_kb": 36,
+  "size": 10124,
   "maintainer": "elPytel",
   "upstream": "",
-  "file": "gothi-wardrive_0.1.0-1maemo1_armel.deb",
-  "url": "https://n900-resurrection.github.io/n900-repository/pool/main/gothi-wardrive/gothi-wardrive_0.1.0-1maemo1_armel.deb",
-  "other_versions": [],
+  "file": "gothi-wardrive_0.2.0-1maemo1_armel.deb",
+  "url": "https://n900-resurrection.github.io/n900-repository/pool/main/gothi-wardrive/gothi-wardrive_0.2.0-1maemo1_armel.deb",
+  "other_versions": [
+   "0.1.0-1maemo1"
+  ],
   "icon": "/assets/packages/icons/gothi-wardrive.png",
   "install": true
  },
@@ -1884,6 +1887,27 @@
   "install": true
  },
  {
+  "name": "palmdb",
+  "title": "PalmDB (Palm OS applications)",
+  "version": "0.1.0-1maemo3",
+  "section": "user/utilities",
+  "short": "Find, download and install Palm OS applications from palmdb.net for PumpkinOS",
+  "description": "PalmDB (a touch window in the menu) and palmget (the terminal) browse palmdb.net: the list of all applications with search and categories, the page of an\napplication and its files. A chosen file is downloaded and its Palm databases are put into MyDocs/palm, where the pumpkinos package installs them at its next\nstart. The list is kept in SQLite, so it is there at once and can be searched without the network. PalmDB calls its files abandonware, which is not a licence:\ndownload only what you want to use. Python only, the standard library and hildonlite. MIT.",
+  "depends": [
+   "python3.11",
+   "python3-hildonlite (>= 0.5.0)"
+  ],
+  "installed_kb": 80,
+  "size": 27478,
+  "maintainer": "elPytel",
+  "upstream": "",
+  "file": "palmdb_0.1.0-1maemo3_armel.deb",
+  "url": "https://n900-resurrection.github.io/n900-repository/pool/main/palmdb/palmdb_0.1.0-1maemo3_armel.deb",
+  "other_versions": [],
+  "icon": "/assets/packages/icons/palmdb.png",
+  "install": true
+ },
+ {
   "name": "profanity",
   "title": "Profanity",
   "version": "0.19.0-1maemo1",
@@ -1902,6 +1926,28 @@
   "url": "https://n900-resurrection.github.io/n900-repository/pool/main/profanity/profanity_0.19.0-1maemo1_armel.deb",
   "other_versions": [],
   "icon": "/assets/packages/icons/profanity.png",
+  "install": true
+ },
+ {
+  "name": "pumpkinos",
+  "title": "PumpkinOS",
+  "version": "0.1.0-1maemo2",
+  "section": "user/utilities",
+  "short": "PumpkinOS: run Palm OS applications (experimental)",
+  "description": "An open source re-implementation of Palm OS (no ROM needed), in portrait with the Graffiti area. Put .prc and .pdb files into\nMyDocs/palm, they are installed at the next start. Ctrl+H or the house icon returns to the Launcher.\nExperimental: it sometimes crashes and not every application runs.\nSource: https://github.com/n900-resurrection/PumpkinOS (branch n900), GPL v3.",
+  "depends": [
+   "libc6 (>= 2.5)",
+   "libsdl2 (>= 2.30.11)",
+   "python-gtk2"
+  ],
+  "installed_kb": 5008,
+  "size": 2185720,
+  "maintainer": "elPytel (build of PumpkinOS by migueletto)",
+  "upstream": "",
+  "file": "pumpkinos_0.1.0-1maemo2_armel.deb",
+  "url": "https://n900-resurrection.github.io/n900-repository/pool/main/pumpkinos/pumpkinos_0.1.0-1maemo2_armel.deb",
+  "other_versions": [],
+  "icon": "/assets/packages/icons/pumpkinos.png",
   "install": true
  },
  {
